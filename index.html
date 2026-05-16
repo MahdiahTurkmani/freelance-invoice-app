@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Freelance Invoice App</title>
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="logo">
+      💼 InvoicePro
+    </div>
+
+    <nav>
+
+      <a href="index.html">
+        Dashboard
+      </a>
+
+      <a href="clients.html">
+        Clients
+      </a>
+
+      <a href="invoices.html">
+        Invoices
+      </a>
+
+    </nav>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+
+      <h1>
+        Dashboard
+      </h1>
+
+      <button id="themeToggle">
+
+       Toggle Theme
+
+      </button>
+    </header>
+
+    <!-- STATS -->
+    <section class="stats-grid">
+
+      <div class="stat-card">
+
+        <h3>Total Clients</h3>
+
+        <p id="totalClients">
+          0
+        </p>
+
+      </div>
+
+      <div class="stat-card">
+
+        <h3>Total Invoices</h3>
+
+        <p id="totalInvoices">
+          0
+        </p>
+
+      </div>
+
+      <div class="stat-card">
+
+        <h3>Total Revenue</h3>
+
+        <p id="totalRevenue">
+          $0
+        </p>
+
+      </div>
+
+      <div class="stat-card">
+
+        <h3>Paid Invoices</h3>
+
+        <p id="paidInvoices">
+          0
+        </p>
+
+      </div>
+
+    </section>
+
+<!-- DASHBOARD GRID -->
+<section class="dashboard-grid">
+
+  <!-- RECENT INVOICES -->
+  <div class="dashboard-card">
+
+    <h2>
+      Recent Invoices
+    </h2>
+
+    <div id="recentInvoices">
+
+    </div>
+
+  </div>
+
+  <!-- CLIENTS -->
+  <div class="dashboard-card">
+
+    <h2>
+      Recent Clients
+    </h2>
+
+    <div id="recentClients">
+
+    </div>
+
+  </div>
+
+</section>
+
+    <!-- QUOTE -->
+    <section class="quote-card">
+
+      <h2>
+        Daily Motivation
+      </h2>
+
+      <p id="quoteText">
+        Loading quote...
+      </p>
+
+    </section>
+
+  </main>
+
+  <!-- JS -->
+  <script type="module" src="js/main.js"></script>
+  <div id="toastContainer"></div>
+</body>
+</html>

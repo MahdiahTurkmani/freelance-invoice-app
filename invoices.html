@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Invoices</title>
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="logo">
+      💼 InvoicePro
+    </div>
+
+    <nav>
+
+      <a href="index.html">
+        Dashboard
+      </a>
+
+      <a href="clients.html">
+        Clients
+      </a>
+
+      <a href="invoices.html">
+        Invoices
+      </a>
+
+    </nav>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <!-- HEADER -->
+    <header class="topbar">
+
+      <h1>
+        Invoice Management
+      </h1>
+
+    </header>
+
+    <!-- FORM -->
+    <section class="form-card">
+
+      <h2>Create Invoice</h2>
+
+      <form id="invoiceForm">
+
+        <!-- CLIENT -->
+        <select id="invoiceClient">
+
+        </select>
+
+        <!-- SERVICE -->
+        <input
+          type="text"
+          id="serviceTitle"
+          placeholder="Service Title"
+        >
+
+        <!-- DESCRIPTION -->
+        <textarea
+          id="invoiceDescription"
+          placeholder="Description"
+        ></textarea>
+
+        <!-- AMOUNT -->
+        <input
+          type="number"
+          id="invoiceAmount"
+          placeholder="Amount"
+        >
+
+        <!-- DATE -->
+        <input
+          type="date"
+          id="invoiceDate"
+        >
+
+        <!-- BUTTON -->
+        <button type="submit">
+          Save Invoice
+        </button>
+
+      </form>
+
+    </section>
+
+    <!-- TABLE -->
+    <section class="table-card">
+
+      <table>
+
+        <thead>
+
+          <tr>
+
+            <th>Client</th>
+
+            <th>Service</th>
+
+            <th>Amount</th>
+
+            <th>Status</th>
+
+            <th>Date</th>
+
+            <th>Actions</th>
+
+          </tr>
+
+        </thead>
+
+        <tbody id="invoiceTableBody">
+
+        </tbody>
+
+      </table>
+
+    </section>
+
+  </main>
+
+  <!-- JS -->
+  <script type="module" src="js/invoices.js"></script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/invoices.js"></script>
+  <div id="toastContainer"></div>
+</body>
+</html>

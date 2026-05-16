@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Clients</title>
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="logo">
+      💼 Invoice
+    </div>
+
+    <nav>
+
+      <a href="index.html">
+        Dashboard
+      </a>
+
+      <a href="clients.html">
+        Clients
+      </a>
+
+      <a href="invoices.html">
+        Invoices
+      </a>
+
+    </nav>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <!-- HEADER -->
+    <header class="topbar">
+
+      <h1>
+        Client Management
+      </h1>
+
+    </header>
+
+    <!-- FORM -->
+    <section class="form-card">
+
+      <h2>Add New Client</h2>
+
+      <form id="clientForm">
+
+        <input
+          type="text"
+          id="clientName"
+          placeholder="Client Name"
+        >
+
+        <input
+          type="email"
+          id="clientEmail"
+          placeholder="Client Email"
+        >
+
+        <input
+          type="text"
+          id="clientCompany"
+          placeholder="Company"
+        >
+
+        <textarea
+          id="clientNotes"
+          placeholder="Notes"
+        ></textarea>
+
+        <button type="submit">
+          Save Client
+        </button>
+
+      </form>
+
+    </section>
+
+    <!-- TABLE -->
+    <section class="table-card">
+      <input
+  type="text"
+  id="searchClient"
+  placeholder="Search clients..."
+>
+      <table>
+
+        <thead>
+
+          <tr>
+
+            <th>Name</th>
+
+            <th>Email</th>
+
+            <th>Company</th>
+
+            <th>Actions</th>
+
+          </tr>
+
+        </thead>
+
+        <tbody id="clientsTableBody">
+
+        </tbody>
+
+      </table>
+
+    </section>
+
+  </main>
+
+  <!-- JS -->
+  <script type="module" src="js/clients.js"></script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/clients.js"></script>
+
+<div id="toastContainer"></div>
+</body>
+</html>
